@@ -1,0 +1,246 @@
+[2026-12-24 11:56:25] CMP 90HX Gen3 Windows Probe | Admin=True
+Registry: Set HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003\RMPcieLinkSpeed = 0x5 (takes full effect on next driver reload / reboot).
+Registry: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 | DriverDesc='NVIDIA GeForce RTX 3080' | RMPcieLinkSpeed=0x5
+GPU Target   : CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, subsys=0x155510DE) via NvAdminDevice(adapter=0x100)
+RM BusInfoV2 : Max=Gen2 x16 (0x00453D02) | Cur=Gen2 x16 (0x11020100) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+BAR1 Aperture: 256 MiB (256 MiB default)
+
+--- Key PCIe Gen3 / PLM / Quadro Registers ---
+  0x088AB4  XVE_B_PLM                      = 0xFFFFFF8F [CLOSED to L0]
+  0x088FE8  NV_XVE_PROTECT_OTHER_PLM       = 0xFFFFFFFF [OPEN]
+  0x088FEC  NV_XVE_PROTECT_CYA_PLM         = 0xFFFFFFFF [OPEN]
+  0x088FF0  NV_XVE_PROTECT_NON_CYA_PLM     = 0xFFFFFFFF [OPEN]
+  0x08E1B0  NV_XP_PEX_PAD_PLM              = 0xFFFFFFFF [OPEN]
+  0x08E1B4  NV_XP_PROTECT_OTHER_PLM        = 0xFFFFFFFF [OPEN]
+  0x08E1B8  NV_XP_PROTECT_CYA_PLM          = 0xFFFFFFFF [OPEN]
+  0x08E1BC  NV_XP_PROTECT_NON_CYA_PLM      = 0xFFFFFFFF [OPEN]
+  0x08E1F0  NV_XP_PROTECT_PL_LINK_CFG_PLM  = 0xFFFFFFFF [OPEN]
+  0x8200E0  PLM_DEBUGCTRL                  = 0xFFFFFF8F [CLOSED to L0]
+  0x8200E4  PLM_FUSETIME                   = 0xFFFFFF8F [CLOSED to L0]
+  0x823800  FEAT_OVR_ECC_PLM               = 0xFFFFFF8F [CLOSED to L0]
+  0x823804  FEAT_OVR_PLM                   = 0xFFFFFFFF [OPEN]
+  0x088084  XVE_LINK_CAP                   = 0x00453D02 [MaxSpeed=Gen2, MaxWidth=x16]
+  0x088088  XVE_LINK_CTRL_STATUS           = 0x11020100 [CurSpeed=Gen2, CurWidth=x16]
+  0x0880A4  XVE_LINK_CAP2                  = 0x00000006
+  0x0880A8  XVE_LINK_CTRL2                 = 0x00010002
+  0x08841C  NV_XVE_PRIV_MISC_1             = 0xE0B60D00
+  0x08860C  NV_XVE_VSEC_DEVICE             = 0x00000801 [consumer=1, GEN2=1, GEN3_BIT12=0]
+  0x088610  NV_XVE_VSEC_HIERARCHY          = 0x00001001
+  0x08872C  NV_XVE_FUSE_OVERRIDE           = 0x00000006
+  0x08C040  NV_XP_PL_LINK_CONFIG_0         = 0x80085800
+  0x08C1C0  NV_XP_PL_LCTRL_2               = 0x00220000
+  0x08C2C0  NV_XP_PL_CYA_0                 = 0x00802001
+  0x08E110  XP3G_OVR0                      = 0x00000000
+  0x08E11C  XP3G_OVR3                      = 0x00000000
+  0x08E12C  XP3G_VAL3                      = 0x00000000
+  0x820040  NV_FUSE_EN_SW_OVERRIDE         = 0x00000001
+  0x820060  NV_FUSE_DEBUGCTRL              = 0x00000000
+  0x820084  NV_FUSE_DSOV                   = 0x00000001
+  0x823808  FEAT_OVR_QUADRO                = 0x00000381 [SM_TTU=0, TTU_OVR=0]
+  0x823814  FEAT_READOUT                   = 0x00000033
+
+Log written to: evidence/gen3_probe_log.txt
+
+============================================================================
+[2026-12-26 00:48:44] CMP 90HX Gen3 Windows Probe | Admin=True
+Registry: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 | DriverDesc='NVIDIA GeForce RTX 3080' | RMPcieLinkSpeed=0x5
+GPU Target   : CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, subsys=0x155510DE) via NvAdminDevice(adapter=0x100)
+RM BusInfoV2 : Max=Gen2 x16 (0x00453D02) | Cur=Gen2 x16 (0x11020100) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+BAR1 Aperture: 256 MiB (256 MiB default)
+
+--- Key PCIe Gen3 / PLM / Quadro Registers ---
+  0x088AB4  XVE_B_PLM                      = 0xFFFFFFFF [OPEN]
+  0x088FE8  NV_XVE_PROTECT_OTHER_PLM       = 0xFFFFFFFF [OPEN]
+  0x088FEC  NV_XVE_PROTECT_CYA_PLM         = 0xFFFFFFFF [OPEN]
+  0x088FF0  NV_XVE_PROTECT_NON_CYA_PLM     = 0xFFFFFFFF [OPEN]
+  0x08E1B0  NV_XP_PEX_PAD_PLM              = 0xFFFFFFFF [OPEN]
+  0x08E1B4  NV_XP_PROTECT_OTHER_PLM        = 0xFFFFFFFF [OPEN]
+  0x08E1B8  NV_XP_PROTECT_CYA_PLM          = 0xFFFFFFFF [OPEN]
+  0x08E1BC  NV_XP_PROTECT_NON_CYA_PLM      = 0xFFFFFFFF [OPEN]
+  0x08E1F0  NV_XP_PROTECT_PL_LINK_CFG_PLM  = 0xFFFFFFFF [OPEN]
+  0x8200E0  PLM_DEBUGCTRL                  = 0xFFFFFFFF [OPEN]
+  0x8200E4  PLM_FUSETIME                   = 0xFFFFFFFF [OPEN]
+  0x823800  FEAT_OVR_ECC_PLM               = 0xFFFFFFFF [OPEN]
+  0x823804  FEAT_OVR_PLM                   = 0xFFFFFFFF [OPEN]
+  0x088084  XVE_LINK_CAP                   = 0x00453D02 [MaxSpeed=Gen2, MaxWidth=x16]
+  0x088088  XVE_LINK_CTRL_STATUS           = 0x11020100 [CurSpeed=Gen2, CurWidth=x16]
+  0x0880A4  XVE_LINK_CAP2                  = 0x00000006
+  0x0880A8  XVE_LINK_CTRL2                 = 0x00010002
+  0x08841C  NV_XVE_PRIV_MISC_1             = 0xE0B68D00
+  0x08860C  NV_XVE_VSEC_DEVICE             = 0x00000801 [consumer=1, GEN2=1, GEN3_BIT12=0]
+  0x088610  NV_XVE_VSEC_HIERARCHY          = 0x00001001
+  0x08872C  NV_XVE_FUSE_OVERRIDE           = 0x0000000E
+  0x08C040  NV_XP_PL_LINK_CONFIG_0         = 0x80085800
+  0x08C1C0  NV_XP_PL_LCTRL_2               = 0x00120000
+  0x08C2C0  NV_XP_PL_CYA_0                 = 0x00802000
+  0x08E110  XP3G_OVR0                      = 0x00000001
+  0x08E11C  XP3G_OVR3                      = 0x00000004
+  0x08E12C  XP3G_VAL3                      = 0x00200000
+  0x820040  NV_FUSE_EN_SW_OVERRIDE         = 0x00000001
+  0x820060  NV_FUSE_DEBUGCTRL              = 0x00000000
+  0x820084  NV_FUSE_DSOV                   = 0x00000001
+  0x823808  FEAT_OVR_QUADRO                = 0x03900888 [SM_TTU=1, TTU_OVR=1]
+  0x823814  FEAT_READOUT                   = 0x00000300
+
+Log written to: evidence/gen3_probe_log.txt
+
+============================================================================
+[2026-12-26 00:48:48] CMP 90HX Gen3 Windows Probe | Admin=True
+Registry: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 | DriverDesc='NVIDIA GeForce RTX 3080' | RMPcieLinkSpeed=0x5
+GPU Target   : CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, subsys=0x155510DE) via NvAdminDevice(adapter=0x100)
+RM BusInfoV2 : Max=Gen2 x16 (0x00453D02) | Cur=Gen2 x16 (0x11020100) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+BAR1 Aperture: 256 MiB (256 MiB default)
+
+--- Key PCIe Gen3 / PLM / Quadro Registers ---
+  0x088AB4  XVE_B_PLM                      = 0xFFFFFFFF [OPEN]
+  0x088FE8  NV_XVE_PROTECT_OTHER_PLM       = 0xFFFFFFFF [OPEN]
+  0x088FEC  NV_XVE_PROTECT_CYA_PLM         = 0xFFFFFFFF [OPEN]
+  0x088FF0  NV_XVE_PROTECT_NON_CYA_PLM     = 0xFFFFFFFF [OPEN]
+  0x08E1B0  NV_XP_PEX_PAD_PLM              = 0xFFFFFFFF [OPEN]
+  0x08E1B4  NV_XP_PROTECT_OTHER_PLM        = 0xFFFFFFFF [OPEN]
+  0x08E1B8  NV_XP_PROTECT_CYA_PLM          = 0xFFFFFFFF [OPEN]
+  0x08E1BC  NV_XP_PROTECT_NON_CYA_PLM      = 0xFFFFFFFF [OPEN]
+  0x08E1F0  NV_XP_PROTECT_PL_LINK_CFG_PLM  = 0xFFFFFFFF [OPEN]
+  0x8200E0  PLM_DEBUGCTRL                  = 0xFFFFFFFF [OPEN]
+  0x8200E4  PLM_FUSETIME                   = 0xFFFFFFFF [OPEN]
+  0x823800  FEAT_OVR_ECC_PLM               = 0xFFFFFFFF [OPEN]
+  0x823804  FEAT_OVR_PLM                   = 0xFFFFFFFF [OPEN]
+  0x088084  XVE_LINK_CAP                   = 0x00453D02 [MaxSpeed=Gen2, MaxWidth=x16]
+  0x088088  XVE_LINK_CTRL_STATUS           = 0x11020100 [CurSpeed=Gen2, CurWidth=x16]
+  0x0880A4  XVE_LINK_CAP2                  = 0x00000006
+  0x0880A8  XVE_LINK_CTRL2                 = 0x00010002
+  0x08841C  NV_XVE_PRIV_MISC_1             = 0xE0B68D00
+  0x08860C  NV_XVE_VSEC_DEVICE             = 0x00000801 [consumer=1, GEN2=1, GEN3_BIT12=0]
+  0x088610  NV_XVE_VSEC_HIERARCHY          = 0x00001001
+  0x08872C  NV_XVE_FUSE_OVERRIDE           = 0x0000000E
+  0x08C040  NV_XP_PL_LINK_CONFIG_0         = 0x80085800
+  0x08C1C0  NV_XP_PL_LCTRL_2               = 0x00120000
+  0x08C2C0  NV_XP_PL_CYA_0                 = 0x00802000
+  0x08E110  XP3G_OVR0                      = 0x00000001
+  0x08E11C  XP3G_OVR3                      = 0x00000004
+  0x08E12C  XP3G_VAL3                      = 0x00200000
+  0x820040  NV_FUSE_EN_SW_OVERRIDE         = 0x00000001
+  0x820060  NV_FUSE_DEBUGCTRL              = 0x00000000
+  0x820084  NV_FUSE_DSOV                   = 0x00000001
+  0x823808  FEAT_OVR_QUADRO                = 0x03900888 [SM_TTU=1, TTU_OVR=1]
+  0x823814  FEAT_READOUT                   = 0x00000300
+
+=== Running Safe Non-OTP NV_FUSE_DEBUGCTRL (0x820060) Probe ===
+  Initial DEBUGCTRL(0x820060)=0x00000000, DSOV(0x820084)=0x00000001
+  [RMW] DEBUGCTRL toggle bit 0     (0x820060): PRE=0x00000000 -> WANT=0x00000001 -> POST=0x00000001 (wr_st=0x00, LATCHED)
+    -> DSOV(0x820084)=0x00000001, EN_SW_OVERRIDE(0x820040)=0x00000001
+  [RMW] DEBUGCTRL restore          (0x820060): PRE=0x00000001 -> WANT=0x00000000 -> POST=0x00000000 (wr_st=0x00, LATCHED)
+  [RMW] DEBUGCTRL toggle bit 1     (0x820060): PRE=0x00000000 -> WANT=0x00000002 -> POST=0x00000000 (wr_st=0x00, BLOCKED/PARTIAL)
+    -> DSOV(0x820084)=0x00000001, EN_SW_OVERRIDE(0x820040)=0x00000001
+  [RMW] DEBUGCTRL restore          (0x820060): PRE=0x00000000 -> WANT=0x00000000 -> POST=0x00000000 (wr_st=0x00, LATCHED)
+  [RMW] DEBUGCTRL toggle bit 2     (0x820060): PRE=0x00000000 -> WANT=0x00000004 -> POST=0x00000004 (wr_st=0x00, LATCHED)
+    -> DSOV(0x820084)=0x00000001, EN_SW_OVERRIDE(0x820040)=0x00000001
+  [RMW] DEBUGCTRL restore          (0x820060): PRE=0x00000004 -> WANT=0x00000000 -> POST=0x00000000 (wr_st=0x00, LATCHED)
+  [RMW] DEBUGCTRL toggle bit 3     (0x820060): PRE=0x00000000 -> WANT=0x00000008 -> POST=0x00000008 (wr_st=0x00, LATCHED)
+    -> DSOV(0x820084)=0x00000001, EN_SW_OVERRIDE(0x820040)=0x00000001
+  [RMW] DEBUGCTRL restore          (0x820060): PRE=0x00000008 -> WANT=0x00000000 -> POST=0x00000000 (wr_st=0x00, LATCHED)
+  [RMW] DEBUGCTRL toggle bit 4     (0x820060): PRE=0x00000000 -> WANT=0x00000010 -> POST=0x00000010 (wr_st=0x00, LATCHED)
+    -> DSOV(0x820084)=0x00000001, EN_SW_OVERRIDE(0x820040)=0x00000001
+  [RMW] DEBUGCTRL restore          (0x820060): PRE=0x00000010 -> WANT=0x00000000 -> POST=0x00000000 (wr_st=0x00, LATCHED)
+
+Log written to: evidence/gen3_probe_log.txt
+
+============================================================================
+[2026-12-26 01:23:30] CMP 90HX Gen3 Windows Probe | Admin=False
+Registry: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 | DriverDesc='NVIDIA GeForce RTX 3080' | RMPcieLinkSpeed=0x5
+GPU Target   : CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, subsys=0x155510DE) via NvAdminDevice(adapter=0x100)
+RM BusInfoV2 : Max=Gen2 x16 (0x00453D02) | Cur=Gen2 x16 (0x11020100) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+BAR0 (MMIO)  :    16 MiB @ 0x000080000000
+BAR1 (VRAM)  :   256 MiB @ 0x006000000000 [256 MiB stock]
+BAR3 (INST)  :    32 MiB @ 0x006010000000
+
+--- Key PCIe Gen3 / PLM / Quadro Registers ---
+  0x088AB4  XVE_B_PLM                      = ERR(0x04) [Run as Administrator]
+  0x088FE8  NV_XVE_PROTECT_OTHER_PLM       = ERR(0x04) [Run as Administrator]
+  0x088FEC  NV_XVE_PROTECT_CYA_PLM         = ERR(0x04) [Run as Administrator]
+  0x088FF0  NV_XVE_PROTECT_NON_CYA_PLM     = ERR(0x04) [Run as Administrator]
+  0x08E1B0  NV_XP_PEX_PAD_PLM              = ERR(0x04) [Run as Administrator]
+  0x08E1B4  NV_XP_PROTECT_OTHER_PLM        = ERR(0x04) [Run as Administrator]
+  0x08E1B8  NV_XP_PROTECT_CYA_PLM          = ERR(0x04) [Run as Administrator]
+  0x08E1BC  NV_XP_PROTECT_NON_CYA_PLM      = ERR(0x04) [Run as Administrator]
+  0x08E1F0  NV_XP_PROTECT_PL_LINK_CFG_PLM  = ERR(0x04) [Run as Administrator]
+  0x8200E0  PLM_DEBUGCTRL                  = ERR(0x04) [Run as Administrator]
+  0x8200E4  PLM_FUSETIME                   = ERR(0x04) [Run as Administrator]
+  0x823800  FEAT_OVR_ECC_PLM               = ERR(0x04) [Run as Administrator]
+  0x823804  FEAT_OVR_PLM                   = ERR(0x04) [Run as Administrator]
+  0x088084  XVE_LINK_CAP                   = ERR(0x04) [Run as Administrator]
+  0x088088  XVE_LINK_CTRL_STATUS           = ERR(0x04) [Run as Administrator]
+  0x0880A4  XVE_LINK_CAP2                  = ERR(0x04) [Run as Administrator]
+  0x0880A8  XVE_LINK_CTRL2                 = ERR(0x04) [Run as Administrator]
+  0x08841C  NV_XVE_PRIV_MISC_1             = ERR(0x04) [Run as Administrator]
+  0x08860C  NV_XVE_VSEC_DEVICE             = ERR(0x04) [Run as Administrator]
+  0x088610  NV_XVE_VSEC_HIERARCHY          = ERR(0x04) [Run as Administrator]
+  0x088724  NV_XVE_CYA_2_REBAR             = ERR(0x04) [Run as Administrator]
+  0x08872C  NV_XVE_FUSE_OVERRIDE           = ERR(0x04) [Run as Administrator]
+  0x088BB8  XVE_REBAR_ECAP_HDR             = ERR(0x04) [Run as Administrator]
+  0x088BBC  XVE_REBAR_CAP0                 = ERR(0x04) [Run as Administrator]
+  0x088BC0  XVE_REBAR_CTL0                 = ERR(0x04) [Run as Administrator]
+  0x088DCC  NV_XVE_REBAR_CFG               = ERR(0x04) [Run as Administrator]
+  0x08C040  NV_XP_PL_LINK_CONFIG_0         = ERR(0x04) [Run as Administrator]
+  0x08C1C0  NV_XP_PL_LCTRL_2               = ERR(0x04) [Run as Administrator]
+  0x08C2C0  NV_XP_PL_CYA_0                 = ERR(0x04) [Run as Administrator]
+  0x08E110  XP3G_OVR0                      = ERR(0x04) [Run as Administrator]
+  0x08E11C  XP3G_OVR3                      = ERR(0x04) [Run as Administrator]
+  0x08E12C  XP3G_VAL3                      = ERR(0x04) [Run as Administrator]
+  0x820040  NV_FUSE_EN_SW_OVERRIDE         = ERR(0x04) [Run as Administrator]
+  0x820060  NV_FUSE_DEBUGCTRL              = ERR(0x04) [Run as Administrator]
+  0x820084  NV_FUSE_DSOV                   = ERR(0x04) [Run as Administrator]
+  0x823808  FEAT_OVR_QUADRO                = ERR(0x04) [Run as Administrator]
+  0x823814  FEAT_READOUT                   = ERR(0x04) [Run as Administrator]
+
+Log written to: evidence/gen3_probe_log.txt
+
+============================================================================
+[2026-12-26 01:34:27] CMP 90HX Gen3 Windows Probe | Admin=True
+Registry: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 | DriverDesc='NVIDIA GeForce RTX 3080' | RMPcieLinkSpeed=0x5
+GPU Target   : CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, subsys=0x155510DE) via NvAdminDevice(adapter=0x100)
+RM BusInfoV2 : Max=Gen2 x16 (0x00453D02) | Cur=Gen2 x16 (0x11020100) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+BAR0 (MMIO)  :    16 MiB @ 0x000080000000
+BAR1 (VRAM)  : 16384 MiB @ 0x006400000000 [16.0 GiB FULL ReBAR ON!]
+BAR3 (INST)  :    32 MiB @ 0x006800000000
+
+--- Key PCIe Gen3 / PLM / Quadro Registers ---
+  0x088AB4  XVE_B_PLM                      = 0xFFFFFFFF [OPEN]
+  0x088FE8  NV_XVE_PROTECT_OTHER_PLM       = 0xFFFFFFFF [OPEN]
+  0x088FEC  NV_XVE_PROTECT_CYA_PLM         = 0xFFFFFFFF [OPEN]
+  0x088FF0  NV_XVE_PROTECT_NON_CYA_PLM     = 0xFFFFFFFF [OPEN]
+  0x08E1B0  NV_XP_PEX_PAD_PLM              = 0xFFFFFFFF [OPEN]
+  0x08E1B4  NV_XP_PROTECT_OTHER_PLM        = 0xFFFFFFFF [OPEN]
+  0x08E1B8  NV_XP_PROTECT_CYA_PLM          = 0xFFFFFFFF [OPEN]
+  0x08E1BC  NV_XP_PROTECT_NON_CYA_PLM      = 0xFFFFFFFF [OPEN]
+  0x08E1F0  NV_XP_PROTECT_PL_LINK_CFG_PLM  = 0xFFFFFFFF [OPEN]
+  0x8200E0  PLM_DEBUGCTRL                  = 0xFFFFFFFF [OPEN]
+  0x8200E4  PLM_FUSETIME                   = 0xFFFFFFFF [OPEN]
+  0x823800  FEAT_OVR_ECC_PLM               = 0xFFFFFFFF [OPEN]
+  0x823804  FEAT_OVR_PLM                   = 0xFFFFFFFF [OPEN]
+  0x088084  XVE_LINK_CAP                   = 0x00453D02 [MaxSpeed=Gen2, MaxWidth=x16]
+  0x088088  XVE_LINK_CTRL_STATUS           = 0x11020100 [CurSpeed=Gen2, CurWidth=x16]
+  0x0880A4  XVE_LINK_CAP2                  = 0x00000006
+  0x0880A8  XVE_LINK_CTRL2                 = 0x00010002
+  0x08841C  NV_XVE_PRIV_MISC_1             = 0xE0B60D00
+  0x08860C  NV_XVE_VSEC_DEVICE             = 0x00000801 [consumer=1, GEN2=1, GEN3_BIT12=0]
+  0x088610  NV_XVE_VSEC_HIERARCHY          = 0x00001001
+  0x088724  NV_XVE_CYA_2_REBAR             = 0x00000030 [ReBAR CYA OPEN (0x30)]
+  0x08872C  NV_XVE_FUSE_OVERRIDE           = 0x00000006
+  0x088BB8  XVE_REBAR_ECAP_HDR             = 0x00000460
+  0x088BBC  XVE_REBAR_CAP0                 = 0x0007FC00
+  0x088BC0  XVE_REBAR_CTL0                 = 0x00000E01 [BAR1, size_idx=14 -> 16384 MiB]
+  0x088DCC  NV_XVE_REBAR_CFG               = 0x80000008 [EN=1, sel=8 -> 16384 MiB]
+  0x08C040  NV_XP_PL_LINK_CONFIG_0         = 0x80085800
+  0x08C1C0  NV_XP_PL_LCTRL_2               = 0x00220000
+  0x08C2C0  NV_XP_PL_CYA_0                 = 0x00802001
+  0x08E110  XP3G_OVR0                      = 0x00000000
+  0x08E11C  XP3G_OVR3                      = 0x00000000
+  0x08E12C  XP3G_VAL3                      = 0x00000000
+  0x820040  NV_FUSE_EN_SW_OVERRIDE         = 0x00000001
+  0x820060  NV_FUSE_DEBUGCTRL              = 0x00000000
+  0x820084  NV_FUSE_DSOV                   = 0x00000001
+  0x823808  FEAT_OVR_QUADRO                = 0x03900888 [SM_TTU=1, TTU_OVR=1]
+  0x823814  FEAT_READOUT                   = 0x00000300
+
+Log written to: evidence/gen3_probe_log.txt

@@ -1,0 +1,75 @@
+Admin Elevated: YES
+=== Found CMP 90HX @ 0000:01:00.0 (gpu_id=0x100, dev_id=0x220d10de, subsys=0x155510de) via NvAdminDevice(adapter=0x100) (use_ptr=False) ===
+RM BusInfoV2: LnkCap_raw=0x00453d02 (Max=Gen2 x16) | LnkSta_raw=0x11020100 (Cur=Gen2 x16) | GenInfo=0x00011000 (cap=Gen2 cur=Gen2 gpu=Gen1)
+  BAR[0]: size=16 MiB (sz_mb=16), phys=0x000080000000, flags=0x0
+  BAR[1]: size=256 MiB (sz_mb=256), phys=0x006000000000, flags=0x0
+  BAR[2]: size=32 MiB (sz_mb=32), phys=0x006010000000, flags=0x0
+  BAR[3]: size=0 MiB (sz_mb=0), phys=0x000000000000, flags=0x0
+
+--- BAR0 Read-Only Snapshot via EXEC_REG_OPS (NVOS54 ptr 0x20800122) (ctrl_st=0x0) ---
+  0x000000  PMC_BOOT_0                                 = 0xB72000A1  (OK)
+  0x840408  SEC2_SCP_CTL_STAT                          = 0x00000000  (OK)
+  0x110408  GSP_SCP_CTL_STAT                           = 0x00000002  (OK)
+  0x823800  FEAT_OVR_ECC_PLM (Gen2 gate #1)            = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x823804  FEAT_OVR_PLM (Compute SS gate)             = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+  0x823B04  GFX_SPEED_SELECT_PLM (Render gate)         = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+  0x823810  PCIE_FUSE_OVERRIDE                         = 0x002AAAAA  (OK)
+  0x82381C  FEAT_OVR_SM_SPEED_SELECT (SS0)             = 0x88888888  (OK)
+  0x823820  FEAT_OVR_SM_SPEED_SELECT_1 (SS1)           = 0x00000008  (OK)
+  0x823830  FEAT_OVR_GFX_SPEED_SELECT                  = 0x00000004  (OK)
+  0x820000  NV_FUSE_FUSECTRL                           = 0xE0040000  (OK)
+  0x82000C  NV_FUSE_FUSEWDATA                          = 0x00000000  (OK)
+  0x820010  NV_FUSE_FUSETIME_RD1                       = 0x00010101  (OK)
+  0x820014  NV_FUSE_FUSETIME_RD2                       = 0x00000001  (OK)
+  0x820040  NV_FUSE_EN_SW_OVERRIDE                     = 0x00000001  (OK)
+  0x820060  NV_FUSE_DEBUGCTRL                          = 0x00000000  (OK)
+  0x820070  NV_FUSE_CRC_STATUS                         = 0x00004555  (OK)
+  0x820078  NV_FUSE_ENABLE_FUSE_PROGRAM_STATUS         = 0x00000001  (OK)
+  0x820084  NV_FUSE_DISABLE_SW_OVERRIDE_STATUS (DSOV)  = 0x00000001  (OK)
+  0x8200D0  PLM_CLAMP_EN_RESET (OPTB+0x00)             = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200D8  PLM_RECONFIG (OPTB+0x08)                   = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200DC  PLM_PCIE_LANE (OPTB+0x0C)                  = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200E0  PLM_DEBUGCTRL (OPTB+0x10) [KEY]            = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200E4  PLM_FUSETIME (OPTB+0x14) [KEY]             = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200F4  PLM_FUSEWDATA (OPTB+0x24)                  = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x8200F8  PLM_FUSECTRL                               = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+  0x8200FC  PLM_OPT                                    = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+  0x820168  OPT_SM_TTU_EN (RT Cores)                   = 0x00000000  (OK)
+  0x820250  OPT_DISABLE_GEN3_SPEED                     = 0x00000001  (OK)
+  0x820314  OPT_SECURED_BURN_FEATURE_ENABLE (SBFE)     = 0x00000001  (OK)
+  0x820434  OPT_PRIV_SEC_EN                            = 0x00000001  (OK)
+  0x82048C  OPT_SECURE_FUSE_WDATA_WR_SECURE            = 0x00000001  (OK)
+  0x820520  OPT_PCIE_MAGIC_BITS_D                      = 0x16E80000  (OK)
+  0x82057C  OPT_PCIE_BOOT_GEN23_DISABLE                = 0x00000001  (OK)
+  0x820580  OPT_PCIE_BOOT_GEN3_DISABLE                 = 0x00000001  (OK)
+  0x82074C  OPT_SECURE_GSP_DEBUG_DIS                   = 0x00000001  (OK)
+  0x820B7C  OPT_SECURE_FUSE_DEBUGCTRL_WR_SECURE        = 0x00000001  (OK)
+  0x821058  OPT_SECURE_FUSE_RESENSE_DISABLE            = 0x00000001  (OK)
+  0x821068  OPT_XVE_10B_TAG_REQUESTER_DISABLE          = 0x00000001  (OK)
+  0x088084  XVE_LINK_CAP                               = 0x00453D02  (OK)
+  0x088088  XVE_LINK_CTRL_STATUS                       = 0x11020100  (OK)
+  0x0880A4  XVE_LINK_CAP2                              = 0x00000006  (OK)
+  0x0880A8  XVE_LINK_CTRL2                             = 0x00010002  (OK)
+  0x08841C  XVE_PRIV_MISC_1                            = 0xE0B60D00  (OK)
+  0x08860C  XVE_VSEC_DEVICE                            = 0x00000801  (OK)
+  0x088610  XVE_VSEC_HIERARCHY                         = 0x00001001  (OK)
+  0x088724  XVE_CYA_2 (ReBAR CYA)                      = 0x00000028  (OK)
+  0x08872C  XVE_LTSSM_OVR                              = 0x00000006  (OK)
+  0x088AB4  XVE_B_PLM                                  = 0xFFFFFF8F  (OK)  [CLOSED to L0 (wprot=0x8, L3=Y)]
+  0x088DCC  XVE_REBAR_CFG                              = 0x80000008  (OK)
+  0x088FE8  XVE_D0_PLM (Gen2 gate #2)                  = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+  0x08C040  XP_LINK_CFG0                               = 0x80085800  (OK)
+  0x08C1C0  XP_PL_LINK_RATE                            = 0x00220000  (OK)
+  0x08C2C0  XP_PL_CYA0                                 = 0x00802001  (OK)
+  0x08E100  XP3G_STATUS0                               = 0x00000001  (OK)
+  0x08E110  XP3G_OVR0                                  = 0x00000000  (OK)
+  0x08E120  XP3G_VAL0                                  = 0x00000000  (OK)
+  0x08E1B0  XP3G_PLM0                                  = 0xFFFFFFFF  (OK)  [OPEN (L0 RW enabled!)]
+
+--- Summary ---
+  Readable BAR0 registers : 58/58
+  PLM_DEBUGCTRL (0x8200E0): 0xFFFFFF8F (CLOSED)
+  PLM_FUSETIME  (0x8200E4): 0xFFFFFF8F (CLOSED)
+  DSOV          (0x820084): 0x00000001
+  RESENSE_DIS   (0x821058): 0x00000001
+Saved report to: evidence/bar0_snapshot.txt
